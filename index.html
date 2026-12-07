@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AEGIS PROTOCOL</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" aria-label="Aegis Protocol game"></canvas>
+  <div id="hud" hidden>
+    <div id="boss-hud"><div id="boss-name"></div><div id="boss-bar"><i id="boss-lag"></i><i id="boss-fill"></i></div></div>
+    <div id="player-hud"><div id="hp-blocks"></div><div id="dash-state">Dash ready</div><div id="super-bar"><i id="super-fill"></i></div><div id="super-label"></div></div>
+    <div id="top-right"><span id="timer">00:00.00</span><span id="weapon-badge"></span><button id="btn-mute" title="Mute (M)">M</button><button id="btn-pause" title="Pause (P)">P</button></div>
+  </div>
+  <div id="overlay"></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
